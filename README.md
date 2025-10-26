@@ -1,4 +1,9 @@
-# React + TypeScript + Vite
+# medichain
+Medichain is a blockchain patient data storing innovation
+
+## Tech Stack
+
+This project is built with React + TypeScript + Vite.
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
